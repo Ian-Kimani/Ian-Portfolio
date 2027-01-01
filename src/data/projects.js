@@ -6,9 +6,9 @@ const projects = [
     year: "2025",
     category: "Coffee Factory IoT & Edge Runtime",
     summary:
-      "Offline-first desktop system for coffee factories. Connects directly to digital weighing scales + thermal printers , records deliveries locally (even during power/internet outages), prints receipts, and sends SMS confirmations to farmers.",
+      "A desktop application for coffee factory weighing stations. It reads weights from digital scales, records deliveries locally, prints farmer receipts and handles tasks such as SMS and cloud sync in the background.",
     description:
-      "An offline-first desktop application engineered for rural coffee factories across Kenya. Interfacing directly with digital weighing scales and thermal receipt printers, it captures unalterable delivery weights even in areas with zero internet connectivity.",
+      "KahawaManager Edge is the desktop side of a coffee factory management system. It connects the weighing station to digital scales and receipt printers, while keeping delivery records on the local machine so the core workflow does not depend on a constant internet connection.",
     stack: ["Python", "CustomTkinter", "PostgreSQL", "PySerial", "ESC/POS", "Threading"],
     image: "/images/kahawa_manager_edge.png",
     altText: "KahawaManager Edge desktop interface showing hardware integration and coffee weighing data",
@@ -31,13 +31,13 @@ const projects = [
       linkText: "KahawaManager Cloud case study"
     },
     caseStudy: {
-      tagline: "Bridging physical industrial hardware with resilient offline data capture in rural factories.",
+      tagline: "The weighing station still needs to work when the internet doesn't.",
       problem:
-        "Rural coffee factories in Kenya often face frequent electrical outages and no cellular connectivity. Under traditional manual operations, thousands of smallholder farmers queue for hours while clerks handwrite delivery receipts in paper ledgers. This manual process causes severe time wastage, arithmetic errors, and vulnerability to weight manipulation at the weighing station.",
+        "Coffee factories need to record deliveries quickly and accurately, but the working conditions are not always friendly to software. Internet connections can drop, power can be unreliable, and the weighing process depends on physical devices such as digital scales and receipt printers. A system that relies on a live cloud connection, or freezes while printing or sending a message, can interrupt the work happening at the factory.",
       architecture:
-        "Engineered as a standalone offline-first desktop application utilizing Python and CustomTkinter, backed by a local PostgreSQL engine designed to guarantee zero data loss. The core technical foundation is direct serial hardware integration using `PySerial`, communicating over RS-232/USB with industrial digital weighing indicators. A dedicated multithreaded architecture isolates hardware polling from the UI event loop, ensuring sub-second response times without locking.",
+        "I built the desktop application in Python with CustomTkinter and used PostgreSQL for local records. PySerial handles communication with the weighing scale, while receipt printing uses ESC/POS-compatible printer workflows. I separated slower tasks such as printing, SMS requests and synchronization from the main interface using background workers and queues, so those operations do not hold up the weighing screen.",
       solution:
-        "When a farmer places cherry sacks onto the weighing platform, the software queries the digital scale via serial protocols, locks the tare and gross weights, records an immutable delivery entry, and immediately prints a serialized duplicate receipt using an ESC/POS thermal printer. If cellular internet is momentarily detected, it queues SMS notifications. Even if the factory operates offline for weeks, weighing operations continue uninterrupted at full velocity.",
+        "A clerk can capture a delivery at the weighing station, save the record locally and print a receipt for the farmer. The application reads the scale through a serial connection and uses a stability check before a weight can be accepted. Tasks that involve external devices or network services are handled separately, and records can be synchronized with the cloud application when connectivity is available.",
       highlights: [
         "Direct RS-232/USB serial integration with digital weighing scale indicators via PySerial",
         "ESC/POS thermal printer generation for instant serialized farmer delivery receipts",
@@ -54,9 +54,9 @@ const projects = [
     year: "2026",
     category: "Distributed Systems & Cloud Sync",
     summary:
-      "Multi-tenant cloud dashboard that syncs with offline Edge devices . Handles analytics, factory expenses, farmer advances, bulk SMS, and end-of-season payments.",
+      "A web platform for coffee cooperatives to manage factory activity, farmer records, advances, expenses, reports and payouts, while receiving delivery data from KahawaManager Edge.",
     description:
-      "A distributed, multi-tenant cloud management platform that synchronizes with remote KahawaManager Edge instances via an efficient delta-sync protocol, giving cooperative executives consolidated visibility and automated payout workflows.",
+      "KahawaManager Cloud is the web application that brings information from factory weighing stations into one place. It gives cooperative and factory teams tools to review deliveries, manage farmer advances and expenses, work with reports, and handle end-of-season payout processes.",
     stack: ["React", "Node.js", "Express", "PostgreSQL", "Delta Sync", "M-Pesa API", "Bulk SMS"],
     image: "/images/kahawa_manager_cloud.png",
     altText: "KahawaManager Cloud dashboard displaying distributed analytics and farmer financial records",
@@ -79,13 +79,13 @@ const projects = [
       linkText: "KahawaManager Edge case study"
     },
     caseStudy: {
-      tagline: "Consolidating distributed rural factory nodes through conflict-aware synchronization.",
+      tagline: "The cloud side brings records from separate factory stations into one shared workspace.",
       problem:
-        "While local factory stations run reliably offline on KahawaManager Edge, cooperative society chairmen and financial managers need central visibility over multiple dispersed coffee deliveries in the factory. Consolidating season yields, auditing store requisitions, and issuing timely mobile money payouts to thousands of farmers previously required physical paper couriers or fragile spreadsheets.",
+        "A cooperative can work across several factories, each recording deliveries and day-to-day activity locally. Without a shared system, managers have to piece together information from separate records to understand production, track farmer advances and expenses, and prepare end-of-season payments. The challenge is not just collecting the data; it is keeping it organised by cooperative and factory, and handling retries when an edge device reconnects after being offline.",
       architecture:
-        "Built with Node.js, Express, and PostgreSQL, the platform implements a custom Delta Sync protocol based on monotonically increasing revision tokens and idempotent payload processing. Whenever an edge machine establishes intermittent internet access, it submits compressed incremental logs. The cloud sync gateway processes batches inside ACID database transactions, preventing double-entry and handling intermittent packet loss gracefully.",
+        "I built the platform with React on the frontend and Node.js, Express and PostgreSQL on the backend. The data model separates societies, factories, users, farmers, deliveries, advances and payouts. Role-based access controls what a society-level user or factory-level user can see. The Edge application communicates with the backend through API endpoints, and the platform also uses Socket.io to push relevant updates to connected web clients.",
       solution:
-        "The multi-tenant cloud portal aggregates factory intakes in real time, generates yield analytics, manages factory-level operational expenses, and automates farmer advance deductions. Crucially, it interfaces with payment gateway APIs (including M-Pesa B2C) to disburse earnings directly to farmers' mobile wallets, while broadcasting automated bulk SMS transaction statements.",
+        "The platform receives delivery records from the factory application and makes them available alongside farmer, season, advance and expense information. It includes reporting and payout workflows, with integrations for services such as M-Pesa and SMS. I also worked on safeguards around synchronization so that a retried delivery submission can be recognised rather than treated as a completely new transaction.",
       highlights: [
         "Custom Delta Synchronization engine with idempotent batching and revision tokens",
         "Multi-tenant organization partitioning ensuring cooperative-level data isolation",
@@ -102,9 +102,9 @@ const projects = [
     year: "2026",
     category: "Rental Management SaaS",
     summary:
-      "Multi-tenant property management SaaS. Automated rent billing, arrears calculation, utility sub-metering, and print-ready invoices.",
+      "A property management platform for landlords and managers to keep units, tenants, rent, payments, expenses and monthly statements in one place, with optional water and electricity billing.",
     description:
-      "A multi-tenant SaaS property management platform engineered to eliminate manual ledger tracking for residential and commercial landlords through automated billing engines and utility apportionment.",
+      "Miliqo is a property management platform built around the everyday work of managing rental units. It brings tenant and tenancy records, rent bills, payments, expenses and statements together, with water and electricity billing available for properties that need those features.",
     stack: ["React", "Node.js", "Express", "PostgreSQL", "Prisma", "RBAC", "WhatsApp API"],
     image: "/images/miliqo.png",
     altText: "Miliqo rental management dashboard showing property and rent collection data",
@@ -122,13 +122,13 @@ const projects = [
     },
     featured: true,
     caseStudy: {
-      tagline: "Automating billing calculations and utility distribution across multi-unit properties.",
+      tagline: "Property management involves a lot more than recording who has paid rent.",
       problem:
-        "Managing multiple residential properties in urban Kenya is plagued by manual reconciliation. Tracking which tenant paid via M-Pesa, apportioning communal versus individual sub-meter water and electricity bills, carrying forward floating deposit credits, and manually chasing arrears consume immense operational time and invite errors.",
+        "When property information is spread across notebooks, spreadsheets, receipts and messages, it takes effort to work out which units are occupied, what each tenant owes, which payments have been received and what needs follow-up. Monthly billing and reporting add another layer of repetitive administration. Utility billing makes the picture more complicated because not every property handles water and electricity in the same way.",
       architecture:
-        "Architected with a modern React SPA client and a resilient Node.js/Express backend paired with PostgreSQL and Prisma ORM. The data schema accurately models polymorphic hierarchies: Estates, Properties, Units, Leases, Meter Readings, and Invoices. A granular Role-Based Access Control (RBAC) layer isolates landlord accounts from property caretakers and auditors.",
+        "I built Miliqo as a React frontend with a Node.js and Express API, backed by PostgreSQL and Prisma. The database models properties, units, tenants, tenancies, bills, payments and expenses as related records. The backend keeps the main rental workflow separate from optional utility billing, and uses authentication, role-based access and request validation to protect the application.",
       solution:
-        "Miliqo automates the monthly billing lifecycle end-to-end. On scheduled billing cycles, it computes prorated rent, calculates precise utility costs from sequential water/power meter snapshots, credits any pre-existing balances, and produces detailed itemized statements. Invoices and payment reminders are dispatched automatically via SMS and WhatsApp integrations, driving on-time rent recovery.",
+        "A property manager can set up properties and units, add tenants, record tenancies, create rent bills and record payments. They can then review balances, expenses and occupancy, and generate statements and reports. Where a property needs it, the platform also supports water readings and electricity billing. I built it to bring these recurring tasks into one workflow rather than make managers jump between separate records.",
       highlights: [
         "Automated monthly invoice generation incorporating dynamic sub-meter utility rates",
         "Robust Role-Based Access Control (RBAC) with landlord, manager, and caretaker scopes",
