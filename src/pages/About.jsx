@@ -8,7 +8,7 @@ export default function About() {
     <>
       <SEO
         title="About - Ian Kimani | Software Engineer"
-        description="Learn about Ian Kimani, a Mathematics and Computer Science student at the University of Nairobi building practical software and exploring the wider role of technology."
+        description="Meet Ian Kimani, a Nairobi-based software engineer building practical web applications, backend systems and useful software."
         url="https://iankimani.me/about"
       />
       <a className="skip-link" href="#content">
