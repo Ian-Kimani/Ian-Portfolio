@@ -87,18 +87,18 @@ export default function CaseStudy() {
                 </blockquote>
               )}
 
-              <h2>The Operational Problem</h2>
+              <h2>The problem</h2>
               <p>{project.caseStudy?.problem}</p>
 
-              <h2>Architecture &amp; System Design</h2>
+              <h2>How I approached it</h2>
               <p>{project.caseStudy?.architecture}</p>
 
-              <h2>The Solution &amp; Engineering Implementation</h2>
+              <h2>How it works</h2>
               <p>{project.caseStudy?.solution}</p>
 
               {project.outcomes && (
                 <>
-                  <h2>Outcome</h2>
+                  <h2>What it helps with</h2>
                   <ul>
                     {project.outcomes.map((outcome) => (
                       <li key={outcome}>{outcome}</li>
@@ -109,14 +109,14 @@ export default function CaseStudy() {
 
               {project.evidence && (
                 <>
-                  <h2>Evidence &amp; Context</h2>
+                  <h2>A bit more context</h2>
                   <p>{project.evidence}</p>
                 </>
               )}
 
               {project.caseStudy?.highlights && (
                 <>
-                  <h2>Key Technical Highlights</h2>
+                  <h2>Technical details</h2>
                   <ul>
                     {project.caseStudy.highlights.map((h, idx) => (
                       <li key={idx}>{h}</li>
