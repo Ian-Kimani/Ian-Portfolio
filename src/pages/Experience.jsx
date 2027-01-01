@@ -53,6 +53,14 @@ export default function Experience() {
           <section className="about-section">
             <h2 className="about-section__title">Industry & community engagement</h2>
             <div className="value-item">
+              <h3 className="value-item__title">Data Collection Assistant, Murang'a County Government</h3>
+              <p className="value-item__desc">Short-term field assignment · Four days</p>
+              <p>
+                Took part in a county revenue-stream mapping exercise, collecting information
+                to support the county government's understanding of its revenue sources.
+              </p>
+            </div>
+            <div className="value-item">
               <h3 className="value-item__title">Africa Blockchain Festival</h3>
               <p className="value-item__desc">October 2026 · Sarit Expo Centre, Nairobi</p>
               <p>
