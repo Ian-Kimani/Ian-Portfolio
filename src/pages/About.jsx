@@ -62,6 +62,49 @@ export default function About() {
             </div>
           </div>
 
+          {/* Skills Section */}
+          <div className="about-section">
+            <h2 className="about-section__title">What I work with</h2>
+            <div className="values-grid">
+              <div className="value-item">
+                <p className="value-item__title">Backend development</p>
+                <p className="value-item__desc">
+                  Node.js, Express, Python, REST APIs and building the logic behind applications.
+                </p>
+              </div>
+              <div className="value-item">
+                <p className="value-item__title">Frontend development</p>
+                <p className="value-item__desc">
+                  JavaScript, React and Vite for building clear, practical web interfaces.
+                </p>
+              </div>
+              <div className="value-item">
+                <p className="value-item__title">Databases</p>
+                <p className="value-item__desc">
+                  PostgreSQL, Prisma and relational data modelling.
+                </p>
+              </div>
+              <div className="value-item">
+                <p className="value-item__title">Integrations &amp; connected systems</p>
+                <p className="value-item__desc">
+                  Socket.io, Gemini, M-Pesa and SMS integrations, plus serial communication with weighing scales and receipt printers.
+                </p>
+              </div>
+              <div className="value-item">
+                <p className="value-item__title">Desktop development</p>
+                <p className="value-item__desc">
+                  Python, CustomTkinter and building applications that work with local data and connected devices.
+                </p>
+              </div>
+              <div className="value-item">
+                <p className="value-item__title">Tools &amp; deployment</p>
+                <p className="value-item__desc">
+                  Git, GitHub, Render, Vercel and Neon.
+                </p>
+              </div>
+            </div>
+          </div>
+
           {/* Values Section */}
           <div className="about-section">
             <h2 className="about-section__title">Values &amp; Engineering Philosophy</h2>
