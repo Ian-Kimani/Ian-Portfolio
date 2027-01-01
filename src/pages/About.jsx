@@ -8,7 +8,7 @@ export default function About() {
     <>
       <SEO
         title="About - Ian Kimani | Software Engineer"
-        description="Learn more about Ian Kimani, a software engineer in Nairobi, Kenya, building resilient offline-first systems, distributed sync architectures, and backend services."
+        description="Learn about Ian Kimani, a Mathematics and Computer Science student at the University of Nairobi building practical software and exploring the wider role of technology."
         url="https://iankimani.me/about"
       />
       <a className="skip-link" href="#content">
@@ -20,13 +20,19 @@ export default function About() {
           {/* About Intro */}
           <div className="about-intro">
             <div>
-              <h1 className="about-intro__title">About</h1>
-              <p>Software Engineer. Based in Nairobi, Kenya.</p>
+              <h1 className="about-intro__title">A little about me</h1>
+              <p>I'm Ian, a Mathematics and Computer Science student at the University of Nairobi, based in Nairobi, Kenya.</p>
               <p>
-                I'm a software engineer passionate about backend architecture,
-                system design, and building practical software that solves meaningful
-                problems. I believe technology should solve practical operational
-                hurdles rather than add friction.
+                I got into software development because I wanted to understand how technology works and, more importantly, learn how to build things with it. Since 2025, I've been learning by doing: taking ideas, working through the difficult parts, and turning them into applications people can actually use.
+              </p>
+              <p>
+                That journey has led me to build projects such as Miliqo, a property management platform that became my first paid software delivery, and KahawaManager, a system that brings together factory desktop software and a cloud platform. Each project has taught me something different about understanding a problem, making technical decisions, and seeing a piece of software through.
+              </p>
+              <p>
+                I'm drawn to the parts of engineering that require careful thought: how a system is structured, how its data fits together, how its different parts communicate, and how to make it easier to maintain as it grows. I enjoy learning new tools, but I care more about understanding when and why to use them.
+              </p>
+              <p>
+                Outside the code, I'm curious about the wider role technology plays in society. Conversations around AI, the digital economy, blockchain and internet governance have broadened the questions I ask about the things we build and who they serve.
               </p>
             </div>
             <img
@@ -39,61 +45,24 @@ export default function About() {
 
           {/* Values Section */}
           <div className="about-section">
-            <h2 className="about-section__title">Values &amp; Engineering Philosophy</h2>
+            <h2 className="about-section__title">What matters to me</h2>
             <div className="values-grid">
               <div className="value-item">
-                <p className="value-item__title">Reliable Systems</p>
+                <p className="value-item__title">Understand the problem first</p>
                 <p className="value-item__desc">
-                  I prefer building software that is stable, maintainable, and works consistently.
+                  I want to know who a piece of software is for and what it needs to make easier before deciding how to build it.
                 </p>
               </div>
               <div className="value-item">
-                <p className="value-item__title">Clear Thinking</p>
+                <p className="value-item__title">Keep learning by building</p>
                 <p className="value-item__desc">
-                  Good design and clean code make everything easier to understand and improve over time.
+                  Reading and studying matter, but working through real problems is where many ideas become clear to me.
                 </p>
               </div>
               <div className="value-item">
-                <p className="value-item__title">Practical solutions</p>
+                <p className="value-item__title">Build with care</p>
                 <p className="value-item__desc">
-                  I focus on solving real problems rather than chasing technology for its own sake.
-                </p>
-              </div>
-              <div className="value-item">
-                <p className="value-item__title">Learning with AI</p>
-                <p className="value-item__desc">
-                  I’m actively exploring how AI can improve the tools and systems I build.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          {/* Focus Areas Section */}
-          <div className="about-section">
-            <h2 className="about-section__title">Focus areas</h2>
-            <div className="values-grid">
-              <div className="value-item">
-                <p className="value-item__title">Backend systems  &amp; APIs</p>
-                <p className="value-item__desc">
-                  Designing reliable APIs, clean data models, and solid backend logic.
-                </p>
-              </div>
-              <div className="value-item">
-                <p className="value-item__title">Full-stack development</p>
-                <p className="value-item__desc">
-                  Building complete applications from the database to the user interface.
-                </p>
-              </div>
-              <div className="value-item">
-                <p className="value-item__title">Clean architecture &amp; data modeling </p>
-                <p className="value-item__desc">
-                  Creating maintainable systems with clear structure and well-designed databases.
-                </p>
-              </div>
-              <div className="value-item">
-                <p className="value-item__title">Exploring AI applications in software</p>
-                <p className="value-item__desc">
-                  Exploring how artificial intelligence can be integrated into software solutions to enhance functionality and user experience.
+                  I value clear thinking, sound foundations and software that can be understood, maintained and improved.
                 </p>
               </div>
             </div>
@@ -101,16 +70,16 @@ export default function About() {
 
           {/* Now Section */}
           <div className="about-section">
-            <h2 className="about-section__title">Now</h2>
+            <h2 className="about-section__title">What I'm focused on now</h2>
             <ul className="now-list">
               <li>
-                Learning and experimenting with AI tools and frameworks to enhance software development and problem-solving capabilities.
+                Completing my Mathematics and Computer Science degree at the University of Nairobi.
               </li>
               <li>
-                Building and improving full-stack applications.
+                Improving my backend and full-stack engineering skills by building and refining real applications.
               </li>
               <li>
-                Exploring better ways to design clean and maintainable systems.
+                Exploring practical uses of AI and learning more about the digital economy and internet governance.
               </li>
             </ul>
           </div>
