@@ -37,6 +37,31 @@ export default function About() {
             />
           </div>
 
+          {/* Experience Section */}
+          <div className="about-section">
+            <h2 className="about-section__title">Experience</h2>
+            <div className="value-item">
+              <p className="value-item__title">Independent Software Developer</p>
+              <p className="value-item__desc">2025 – Present</p>
+              <p>
+                I've been building software independently, taking ideas from the
+                problem stage through development and delivery. Most of my work has
+                focused on tools that help people manage day-to-day operations.
+              </p>
+              <ul className="now-list">
+                <li>
+                  Built and delivered Miliqo, a property management application,
+                  as my first paid software project.
+                </li>
+                <li>
+                  Designed and developed KahawaManager, a coffee factory
+                  management system with a desktop application for weighing
+                  stations and a cloud platform for managing records.
+                </li>
+              </ul>
+            </div>
+          </div>
+
           {/* Values Section */}
           <div className="about-section">
             <h2 className="about-section__title">Values &amp; Engineering Philosophy</h2>
