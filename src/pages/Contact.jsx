@@ -67,7 +67,7 @@ export default function Contact() {
                 <p className="value-item__title">Resume</p>
                 <p className="value-item__desc">
                   <a
-                    href="/Ian_Wabacha_Kimani_Resume.pdf"
+                    href="/resume.pdf"
                     className="sidebar-link"
                     target="_blank"
                     rel="noreferrer"
@@ -75,7 +75,7 @@ export default function Contact() {
                     View resume &rarr;
                   </a>
                   <a
-                    href="/Ian_Wabacha_Kimani_Resume.pdf"
+                    href="/resume.pdf"
                     className="sidebar-link"
                     download
                   >
