@@ -7,6 +7,7 @@ const navLinks = [
   { path: "/work", label: "Work" },
   { path: "/skills", label: "Skills" },
   { path: "/experience", label: "Experience" },
+  { path: "/certifications", label: "Certifications" },
   { path: "/about", label: "About" },
   { path: "/contact", label: "Contact" }
 ];
