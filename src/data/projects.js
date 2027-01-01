@@ -4,15 +4,15 @@ const projects = [
     id: "01",
     title: "KahawaManager Edge",
     year: "2025",
-    category: "Offline-First Distributed Systems & Edge Computing",
+    category: "Coffee Factory Management System",
     summary:
       "A desktop application for coffee factory weighing stations. It reads weights from digital scales, records deliveries locally, prints farmer receipts and handles tasks such as SMS and cloud sync in the background.",
     description:
-      "KahawaManager Edge is the local part of an edge-to-cloud coffee factory management system. It connects weighing stations to digital scales and receipt printers, stores delivery records on the factory machine, and synchronizes them with the central cloud platform when connectivity is available.",
+      "KahawaManager Edge is the desktop application used at coffee factory weighing stations. It connects to digital scales and receipt printers, stores delivery records on the factory machine, and sends them to the cloud platform when an internet connection is available.",
     stack: ["Python", "CustomTkinter", "PostgreSQL", "PySerial", "ESC/POS", "Threading"],
     image: "/images/kahawa_manager_edge.png",
     altText: "KahawaManager Edge desktop interface showing hardware integration and coffee weighing data",
-    seoTitle: "KahawaManager Edge | Offline-First Edge Computing | Ian Kimani",
+    seoTitle: "KahawaManager Edge | Offline Desktop & Hardware Integration | Ian Kimani",
     status: "Active / Field Deployment",
     role: "I built the desktop application and worked on the scale connection, local database workflow, receipt printing and background tasks.",
     outcomes: [
@@ -20,7 +20,7 @@ const projects = [
         "Reads weights from a connected digital scale and supports receipt printing.",
         "Moves printing, SMS and sync work away from the main interface so the weighing screen stays responsive."
       ],
-    evidence: "The Edge application works as a local node in the wider distributed system. Factory delivery records are stored on-site first, then synchronized with KahawaManager Cloud so factory operations can continue even when the internet connection is unavailable.",
+    evidence: "The Edge application is one part of the wider KahawaManager system. It keeps delivery records at the factory and synchronizes them with KahawaManager Cloud when a connection is available, so weighing can continue even when the internet is down.",
     links: {
       repository: "https://github.com/Ian-Kimani/KahawaManager-Edge"
     },
@@ -35,15 +35,15 @@ const projects = [
       problem:
         "Coffee factories need to record deliveries quickly and accurately, but the working conditions are not always friendly to software. Internet connections can drop, power can be unreliable, and the weighing process depends on physical devices such as digital scales and receipt printers. A system that relies on a live cloud connection, or freezes while printing or sending a message, can interrupt the work happening at the factory.",
       architecture:
-        "KahawaManager uses an edge-to-cloud setup: the desktop application runs at the factory with its own local PostgreSQL database, while the cloud application provides a central platform for cooperative teams. I built the desktop side in Python with CustomTkinter. PySerial handles communication with the weighing scale, and receipt printing uses ESC/POS-compatible workflows. Background workers and queues keep printing, SMS requests and synchronization from holding up the weighing screen.",
+        "The system has two parts that work together. The desktop application runs at the factory and keeps its own records in a local PostgreSQL database. The cloud application gives cooperative teams a shared place to review that information. I built the desktop side in Python with CustomTkinter. PySerial handles communication with the weighing scale, and receipt printing uses ESC/POS-compatible workflows. Background workers and queues keep printing, SMS requests and synchronization from holding up the weighing screen.",
       solution:
-        "A clerk can capture a delivery at the weighing station, save it to the factory database and print a receipt for the farmer. The application reads the scale through a serial connection and checks that the weight is stable before accepting it. When the network is available, delivery records are synchronized with the central cloud platform. This lets the local workflow continue during connectivity interruptions without treating the cloud as the only place records can be saved.",
+        "A clerk can capture a delivery at the weighing station, save it to the factory database and print a receipt for the farmer. The application reads the scale through a serial connection and checks that the weight is stable before accepting it. When the network is available, delivery records are synchronized with the central cloud platform. The important part is that the factory does not have to stop work just because the internet connection drops. The records can be sent to the cloud once the connection is back.",
       highlights: [
         "Serial communication with digital weighing scales using PySerial",
         "Weight stability checks before a delivery is accepted",
         "Local PostgreSQL storage for factory delivery records",
         "Background queues for printing, SMS and cloud-sync tasks",
-        "Local edge storage with synchronization to a central cloud application",
+        "Local storage at the factory, with records synchronized to the cloud",
         "ESC/POS receipt printing"
       ]
     }
@@ -53,7 +53,7 @@ const projects = [
     id: "02",
     title: "KahawaManager Cloud",
     year: "2026",
-    category: "Distributed Systems & Cloud Sync",
+    category: "Cloud Platform & Data Sync",
     summary:
       "A web platform for coffee cooperatives to manage factory activity, farmer records, advances, expenses, reports and payouts, while receiving delivery data from KahawaManager Edge.",
     description:
@@ -84,7 +84,7 @@ const projects = [
       problem:
         "A cooperative can work across several factories, each recording deliveries and day-to-day activity locally. Without a shared system, managers have to piece together information from separate records to understand production, track farmer advances and expenses, and prepare end-of-season payments. The challenge is not just collecting the data; it is keeping it organised by cooperative and factory, and handling retries when an edge device reconnects after being offline.",
       architecture:
-        "KahawaManager is a distributed edge-to-cloud system: each factory can capture delivery records locally, while this platform provides a central view for cooperative teams. I built the cloud platform with React, Node.js, Express and PostgreSQL. Its data model separates societies, factories, users, farmers, deliveries, advances and payouts. The Edge application communicates with the backend through API endpoints, and Socket.io pushes relevant updates to connected web clients.",
+        "The two applications work together: factory stations can record deliveries locally, and this platform brings those records into one place for cooperative teams. I built the cloud platform with React, Node.js, Express and PostgreSQL. Its data model separates societies, factories, users, farmers, deliveries, advances and payouts. The Edge application sends records to the backend through API endpoints, and Socket.io pushes relevant updates to connected web clients.",
       solution:
         "The platform receives delivery records from the factory application and makes them available alongside farmer, season, advance and expense information. It includes reporting and payout workflows, with integrations for services such as M-Pesa and SMS. I also worked on safeguards around synchronization so that a retried delivery submission can be recognised rather than treated as a completely new transaction.",
       highlights: [
