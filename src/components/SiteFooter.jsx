@@ -20,10 +20,10 @@ export default function SiteFooter() {
           <a href="mailto:kimaniian273@gmail.com">
             Email
           </a>
-          <a href="/Ian_Wabacha_Kimani_Resume.pdf" target="_blank" rel="noreferrer">
+          <a href="/resume.pdf" target="_blank" rel="noreferrer">
             View resume
           </a>
-          <a href="/Ian_Wabacha_Kimani_Resume.pdf" download>
+          <a href="/resume.pdf" download>
             Download resume
           </a>
         </div>
