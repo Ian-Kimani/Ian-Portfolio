@@ -34,7 +34,7 @@ export default function Home() {
                   Welcome to my corner of the internet. I'm a software engineer based in Nairobi, Kenya, building software for problems people and businesses deal with every day. My work spans web applications, backend APIs, connected systems and AI-powered products.
                 </p>
                 <p>
-                  I enjoy understanding a problem, working out how the pieces should fit together, and building something useful from it. I'm especially interested in backend and full-stack engineering, thoughtful system design, and using new tools—including AI—where they genuinely improve the product. I'm open to software engineering opportunities where I can keep learning and contribute to real products.
+                  I enjoy understanding a problem, working out how the pieces should fit together, and building something useful from it. I'm especially interested in backend and full-stack engineering, thoughtful system design, and using new tools, including AI, when they genuinely improve the product. I'm open to software engineering opportunities where I can keep learning and contribute to real products.
                 </p>
               </div>
               <div className="intro-actions">
@@ -122,7 +122,7 @@ export default function Home() {
               <div className="value-item">
                 <p className="value-item__title">Useful AI</p>
                 <p className="value-item__desc">
-                  I’m interested in AI when it makes a product more helpful, understandable, or resilient—not just because it is fashionable.
+                  I’m interested in AI when it makes a product more helpful, understandable, or resilient, not just because it is fashionable.
                 </p>
               </div>
             </div>
