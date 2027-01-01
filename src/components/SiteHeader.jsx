@@ -43,7 +43,7 @@ export default function SiteHeader() {
             );
           })}
           <a
-            href="/Ian_Wabacha_Kimani_Resume.pdf"
+            href="/resume.pdf"
             className="site-nav__link"
             target="_blank"
             rel="noreferrer"
