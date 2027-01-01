@@ -21,9 +21,9 @@ export default function About() {
           <div className="about-intro">
             <div>
               <h1 className="about-intro__title">A little about me</h1>
-              <p>I'm Ian, a Mathematics and Computer Science student at the University of Nairobi, based in Nairobi, Kenya.</p>
+              <p>I'm Ian, a software engineer based in Nairobi, Kenya, with a background in Mathematics and Computer Science at Kenyatta University.</p>
               <p>
-                I got into software development because I wanted to understand how technology works and, more importantly, learn how to build things with it. Since 2025, I've been learning by doing: taking ideas, working through the difficult parts, and turning them into applications people can actually use.
+                I got into software development because I wanted to understand how technology works and, more importantly, learn how to build things with it. I've learned a lot by building: taking ideas, working through the difficult parts, and turning them into applications people can actually use.
               </p>
               <p>
                 That journey has led me to build projects such as Miliqo, a property management platform that became my first paid software delivery, and KahawaManager, a system that brings together factory desktop software and a cloud platform. Each project has taught me something different about understanding a problem, making technical decisions, and seeing a piece of software through.
@@ -73,7 +73,7 @@ export default function About() {
             <h2 className="about-section__title">What I'm focused on now</h2>
             <ul className="now-list">
               <li>
-                Completing my Mathematics and Computer Science degree at the University of Nairobi.
+                Deepening my foundations in Mathematics and Computer Science.
               </li>
               <li>
                 Improving my backend and full-stack engineering skills by building and refining real applications.
