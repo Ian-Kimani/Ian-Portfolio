@@ -54,7 +54,7 @@ export default function Experience() {
             <h2 className="about-section__title">Industry & community engagement</h2>
             <div className="value-item">
               <h3 className="value-item__title">Data Collection Assistant, Murang'a County Government</h3>
-              <p className="value-item__desc">Short-term field assignment · Four days</p>
+              <p className="value-item__desc">Short-term field assignment</p>
               <p>
                 Took part in a county revenue-stream mapping exercise, collecting information
                 to support the county government's understanding of its revenue sources.
