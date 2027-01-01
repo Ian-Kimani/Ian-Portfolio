@@ -12,7 +12,7 @@ I have completed a comprehensive, read-only audit of your portfolio's source cod
 - **Application Type**: Single Page Application (SPA). The HTML is empty on initial load (`<div id="root"></div>`) and populated entirely by JavaScript. Search engines like Google can render this, but social media crawlers (LinkedIn, Twitter) generally cannot.
 
 ## 2. Current SEO Configurations
-- **Current `<title>`**: `Ian Wabacha — Software Engineer` *(Good, concise)*.
+- **Current `<title>`**: `Ian Wabacha , Software Engineer` *(Good, concise)*.
 - **Current Description**: `"Ian Wabacha is a software engineer focused on backend systems, APIs, databases, and practical software."` *(Excellent, keyword-rich without stuffing)*.
 - **Canonical URL**: **Missing**.
 - **Open Graph (OG) Tags**: **Missing**.
@@ -36,7 +36,7 @@ Your semantic HTML structure is excellent. You make appropriate use of `<main>`,
 - **H2s**: `The Problem`, `Architecture & System Design`, `The Solution`
 - **H3s**: `Technology`, `Details`
 
-*Note*: Because this is a standard React SPA without `react-helmet`, the `<title>` of the browser tab does not change when navigating to a case study. It remains "Ian Wabacha — Software Engineer" on every page.
+*Note*: Because this is a standard React SPA without `react-helmet`, the `<title>` of the browser tab does not change when navigating to a case study. It remains "Ian Wabacha , Software Engineer" on every page.
 
 ## 4. Images & Accessibility
 - **Profile Photo** (`/images/profile.png`):
