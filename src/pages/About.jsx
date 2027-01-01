@@ -37,7 +37,7 @@ export default function About() {
             </div>
             <img
               className="about-intro__photo"
-              src="/images/profile.png"
+              src="/images/IMG_20261016_091506_671.jpg"
               alt="Ian Kimani"
               loading="eager"
             />
