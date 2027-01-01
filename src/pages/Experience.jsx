@@ -26,7 +26,7 @@ export default function Experience() {
             <h2 className="about-section__title">Software development</h2>
             <div className="value-item">
               <h3 className="value-item__title">Independent Software Developer</h3>
-              <p className="value-item__desc">2025 – Present</p>
+              <p className="value-item__desc">2025 to present</p>
               <p>
                 I've been building software independently, taking ideas from the problem
                 stage through development and delivery. Most of my work has focused on
