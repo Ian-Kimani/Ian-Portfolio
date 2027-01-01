@@ -12,8 +12,8 @@ export default function Home() {
   return (
     <>
       <SEO
-        title="Ian Kimani - Software Engineer | Full-Stack & AI"
-        description="Ian Kimani is a software engineer based in Nairobi, Kenya, building practical offline-first systems, distributed sync architectures, and multi-tenant platforms."
+        title="Ian Kimani | Software Engineer in Nairobi"
+        description="Ian Kimani is a software engineer in Nairobi, Kenya, building practical web applications, backend systems and software that connects with the real world."
         url="https://iankimani.me/"
       />
       <a className="skip-link" href="#content">
@@ -27,15 +27,23 @@ export default function Home() {
             <div className="intro__text">
               <h1 className="intro__greeting">Hi, I'm Ian</h1>
               <p className="intro__role">
-                Software Engineer building dependable systems
+                Software engineer · Backend & full-stack development
               </p>
               <div className="intro__bio">
                 <p>
-                  Welcome to my corner of the internet. I'm a software engineer based in Nairobi, Kenya. I build software designed to work in the real world—focusing on backend reliability, sound system design, and practical tools that solve tangible problems for people and businesses.
+                  I'm a software engineer based in Nairobi, Kenya. I build practical software for problems people and businesses deal with every day. My work has included web applications, backend APIs, desktop software that connects to physical devices, and systems that can keep recording work when the internet is unavailable.
                 </p>
                 <p>
-                  I care about software that keeps working outside the happy path—and I’m open to engineering roles where I can help build products that people rely on.
+                  I enjoy working across the backend and frontend, understanding how the pieces fit together, and making sure the result is useful beyond a demo. I'm open to software engineering opportunities where I can keep learning and contribute to real products.
                 </p>
+              </div>
+              <div className="intro-actions">
+                <Link className="view-all" to="/work">
+                  Explore my work
+                </Link>
+                <Link className="view-all" to="/contact">
+                  Get in touch
+                </Link>
               </div>
               <div className="socials">
                 <a
@@ -61,12 +69,6 @@ export default function Home() {
                 </a>
                 <a href="mailto:kimaniian273@gmail.com">
                   Email
-                </a>
-                <a href="/resume.pdf" target="_blank" rel="noreferrer">
-                  View resume
-                </a>
-                <a href="/resume.pdf" download>
-                  Download resume
                 </a>
               </div>
             </div>
