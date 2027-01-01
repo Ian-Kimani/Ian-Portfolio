@@ -5,9 +5,14 @@ import SEO from "../components/SEO";
 
 const skillGroups = [
   {
+    title: "Languages",
+    description: "The programming languages I use across the applications I build.",
+    items: ["JavaScript", "Python"]
+  },
+  {
     title: "Backend development",
     description: "Building the logic behind applications, designing APIs and handling the workflows that keep systems running.",
-    items: ["Node.js", "Express", "Python", "REST APIs"]
+    items: ["Node.js", "Express", "JavaScript", "REST APIs"]
   },
   {
     title: "Frontend development",
@@ -32,7 +37,7 @@ const skillGroups = [
   {
     title: "Tools & deployment",
     description: "The tools I use to manage code, host applications and work with cloud databases.",
-    items: ["Git", "GitHub", "Render", "Vercel", "Neon"]
+    items: ["Docker", "Git", "GitHub", "Render", "Vercel", "Neon"]
   }
 ];
 
