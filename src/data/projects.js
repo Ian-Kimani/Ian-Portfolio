@@ -14,13 +14,13 @@ const projects = [
     altText: "KahawaManager Edge desktop interface showing hardware integration and coffee weighing data",
     seoTitle: "KahawaManager Edge | Offline Desktop & Hardware Integration | Ian Kimani",
     status: "Active / Field Deployment",
-    role: "Designed and built the offline desktop application, hardware integrations, local data flow, and receipt workflow.",
+    role: "I built the desktop application and worked on the scale connection, local database workflow, receipt printing and background tasks.",
     outcomes: [
-      "Keeps weighing operations running during power and connectivity interruptions.",
-      "Replaces handwritten delivery records with locally captured, auditable transactions.",
-      "Connects digital scales, thermal printers, and queued SMS notifications in one workflow."
-    ],
-    evidence: "Built for coffee factory operations in Kenya, with the system designed around the constraints of real field deployment rather than an always-online demo.",
+        "Records deliveries on the factory machine without depending on a live internet connection.",
+        "Reads weights from a connected digital scale and supports receipt printing.",
+        "Moves printing, SMS and sync work away from the main interface so the weighing screen stays responsive."
+      ],
+    evidence: "The Edge application is part of the wider KahawaManager system. Its job is to keep the factory weighing workflow usable locally and pass records to the cloud application when a connection is available.",
     links: {
       repository: "https://github.com/Ian-Kimani/KahawaManager-Edge"
     },
@@ -39,11 +39,11 @@ const projects = [
       solution:
         "A clerk can capture a delivery at the weighing station, save the record locally and print a receipt for the farmer. The application reads the scale through a serial connection and uses a stability check before a weight can be accepted. Tasks that involve external devices or network services are handled separately, and records can be synchronized with the cloud application when connectivity is available.",
       highlights: [
-        "Direct RS-232/USB serial integration with digital weighing scale indicators via PySerial",
-        "ESC/POS thermal printer generation for instant serialized farmer delivery receipts",
-        "Zero-latency offline-first database transactions with local audit logging",
-        "Resilient multi-threaded architecture preventing UI freezes during hardware I/O",
-        "Queued transactional outbox ready for upstream synchronization"
+        "Serial communication with digital weighing scales using PySerial",
+        "Weight stability checks before a delivery is accepted",
+        "Local PostgreSQL storage for factory delivery records",
+        "Background queues for printing, SMS and cloud-sync tasks",
+        "ESC/POS receipt printing"
       ]
     }
   },
@@ -62,13 +62,13 @@ const projects = [
     altText: "KahawaManager Cloud dashboard displaying distributed analytics and farmer financial records",
     seoTitle: "KahawaManager Cloud | Offline-First Sync Architecture | Ian Kimani",
     status: "Active / Production",
-    role: "Designed and built the cloud platform, multi-tenant data model, delta-sync workflow, and operational dashboards.",
+    role: "I built the web platform and worked on its backend, database structure, access control, synchronization flow and management dashboards.",
     outcomes: [
-      "Gives cooperative teams one view of activity across distributed factory stations.",
-      "Synchronizes incremental changes instead of repeatedly transferring complete datasets.",
-      "Brings delivery analytics, expenses, farmer advances, payouts, and SMS workflows into one system."
-    ],
-    evidence: "The cloud application is the central half of the KahawaManager system, paired with the Edge application for disconnected factory work.",
+        "Brings delivery records from factory stations into a central platform.",
+        "Organises information around cooperatives, factories, farmers and seasons.",
+        "Supports day-to-day management workflows for advances, expenses, reporting and payouts."
+      ],
+    evidence: "KahawaManager Cloud is designed to work with the Edge desktop application. Together, the two applications cover local delivery capture at the factory and central review by cooperative teams.",
     links: {
       repository: "https://github.com/Ian-Kimani/KahawaManager-Cloud"
     },
@@ -87,11 +87,11 @@ const projects = [
       solution:
         "The platform receives delivery records from the factory application and makes them available alongside farmer, season, advance and expense information. It includes reporting and payout workflows, with integrations for services such as M-Pesa and SMS. I also worked on safeguards around synchronization so that a retried delivery submission can be recognised rather than treated as a completely new transaction.",
       highlights: [
-        "Custom Delta Synchronization engine with idempotent batching and revision tokens",
-        "Multi-tenant organization partitioning ensuring cooperative-level data isolation",
-        "Automated mobile money payment gateway integrations (M-Pesa B2C)",
-        "Cooperative analytics dashboard with seasonal delivery projections and factory yields",
-        "Bulk SMS broadcast pipeline notifying farmers of receipts, payouts, and announcements"
+        "Society- and factory-level data structure",
+        "Role-based access for cooperative and factory users",
+        "API workflow for receiving delivery records from Edge",
+        "Socket.io updates for connected web clients",
+        "Reporting, farmer advances, expenses and payout workflows"
       ]
     }
   },
@@ -110,13 +110,13 @@ const projects = [
     altText: "Miliqo rental management dashboard showing property and rent collection data",
     seoTitle: "Miliqo | Property Management SaaS Case Study | Ian Kimani",
     status: "Live",
-    role: "Designed and built the full-stack product, including the relational data model, billing engine, RBAC, and tenant notifications.",
+    role: "I designed and built the full-stack application, including the database model, backend API and the main property-management workflows.",
     outcomes: [
-      "Turns recurring rent, utility, deposit, and arrears calculations into a repeatable billing workflow.",
-      "Gives landlords and property teams a shared view of occupancy, collections, expenses, and balances.",
-      "Reduces reliance on manual ledgers and spreadsheet reconciliation for multi-unit properties."
-    ],
-    evidence: "Miliqo is a working property-management product focused on the operational details that make rental software useful beyond a dashboard.",
+        "Keeps property, unit, tenant and tenancy records together.",
+        "Helps managers create rent bills, record payments and review outstanding balances.",
+        "Supports expenses, statements and optional water and electricity billing."
+      ],
+    evidence: "Miliqo was built around a real property-management need and became my first paid software delivery. The product is available online, with the source code kept private.",
     links: {
       repository: "https://github.com/Ian-Kimani/Miliqo---Property-Management-System"
     },
@@ -130,11 +130,11 @@ const projects = [
       solution:
         "A property manager can set up properties and units, add tenants, record tenancies, create rent bills and record payments. They can then review balances, expenses and occupancy, and generate statements and reports. Where a property needs it, the platform also supports water readings and electricity billing. I built it to bring these recurring tasks into one workflow rather than make managers jump between separate records.",
       highlights: [
-        "Automated monthly invoice generation incorporating dynamic sub-meter utility rates",
-        "Robust Role-Based Access Control (RBAC) with landlord, manager, and caretaker scopes",
-        "Relational ledger maintaining running account balances, security deposits, and credits",
-        "Automated tenant notifications over SMS and WhatsApp messaging webhooks",
-        "Real-time occupancy metrics, collection rates, and expense tracking visualizations"
+        "Relational models for properties, units, tenants and tenancy history",
+        "Rent billing, payment recording and balance tracking",
+        "Optional water readings and electricity billing workflows",
+        "Authentication, role-based access and request validation",
+        "Tenant statements and property-level reporting"
       ]
     }
   },
