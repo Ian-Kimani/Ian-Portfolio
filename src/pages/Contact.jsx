@@ -27,7 +27,7 @@ export default function Contact() {
     <>
       <SEO
         title="Contact - Ian Kimani | Software Engineer"
-        description="Get in touch with Ian Kimani for software engineering opportunities, offline-first systems, and technical consultations."
+        description="Get in touch with Ian Kimani about software engineering opportunities, collaborations, or project ideas."
         url="https://iankimani.me/contact"
       />
       <a className="skip-link" href="#content">
@@ -39,14 +39,15 @@ export default function Contact() {
           <div className="page-header">
             <h1 className="page-header__title">Contact</h1>
             <p className="page-header__desc">
-              I'm open to software engineering opportunities, especially work involving
-              backend systems, full-stack products, distributed sync, or practical AI.
-              If you’re building something useful, I’d be glad to hear about it.
+              Have a role in mind, a project you're working on, or just want to talk about
+              technology? I'm open to software engineering opportunities,
+              collaborations, and conversations about building useful things.
+              Feel free to reach out.
             </p>
           </div>
 
           <div className="about-section">
-            <h2 className="about-section__title">Direct Reach</h2>
+            <h2 className="about-section__title">Get in touch</h2>
             <div className="values-grid">
               <div className="value-item">
                 <p className="value-item__title">Email</p>
@@ -113,7 +114,10 @@ export default function Contact() {
           </div>
 
           <div className="about-section">
-            <h2 className="about-section__title">Send a Message</h2>
+            <h2 className="about-section__title">Send a message</h2>
+            <p className="page-header__desc">
+              This form opens your email app with the details filled in, so you can review and send your message.
+            </p>
             {submitted ? (
               <div
                 style={{
@@ -176,7 +180,7 @@ export default function Contact() {
                   <input
                     id="subject"
                     type="text"
-                    placeholder="Project inquiry, consulting, or hello"
+                    placeholder="Job opportunity, project, or just saying hello"
                     className="form-input"
                     value={formData.subject}
                     onChange={(e) =>
