@@ -61,6 +61,11 @@ export default function Experience() {
                 how blockchain, crypto and stablecoins connect to financial services
                 and the wider digital economy.
               </p>
+              <p>
+                <a href="https://lnkd.in/p/dTHe6gGD" target="_blank" rel="noreferrer">
+                  Read my reflection on LinkedIn
+                </a>
+              </p>
             </div>
             <div className="value-item">
               <h3 className="value-item__title">Internet Governance Forum (IGF) 2026</h3>
@@ -71,6 +76,11 @@ export default function Experience() {
                 the Youth Foresight session, working through possible future scenarios
                 with other young participants. The experience strengthened my interest
                 in digital governance, policy and how decisions about the internet are made.
+              </p>
+              <p>
+                <a href="https://lnkd.in/p/d7wtYyTn" target="_blank" rel="noreferrer">
+                  Read my reflection on LinkedIn
+                </a>
               </p>
             </div>
             <p>
